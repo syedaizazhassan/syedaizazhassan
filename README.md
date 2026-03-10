@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Tanseef Hassan</h1>
+<h1 align="center">Hi 👋, I'm Aizaz Hassan</h1>
 <h3 align="center">🤖 AI Engineer | Machine Learning Enthusiast | Python Developer</h3>
 
 <p align="center">
